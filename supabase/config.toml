@@ -1,0 +1,10 @@
+project_id = "epovugflrajgaikfwdgq"
+
+[functions.hubtel-initiate]
+verify_jwt = false
+
+[functions.hubtel-callback]
+verify_jwt = false
+
+[functions.donation-metrics]
+verify_jwt = false
